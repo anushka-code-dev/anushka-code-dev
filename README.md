@@ -1,31 +1,26 @@
-Hi, I'm Anushka Bhosale! 👋
+# Student Performance Analysis System
 
-🎓 B.Tech Computer Engineering Student | 2028
+A beginner-friendly Python project demonstrating Decision Tree classification.
 
-💻 Aspiring Software Developer & Data Analyst
+## Features
+- Reads student data from CSV.
+- Uses attendance, study hours, internal marks, assignments, participation and previous score.
+- Trains and evaluates a Decision Tree model.
+- Predicts Excellent, Average or Poor for an entered sample.
 
-🌱 Currently learning Python, SQL, Java and C++.
+## Technologies
+Python, Pandas, Scikit-learn.
 
-📊 Interested in Data Analytics and Machine Learning.
+## Files
+- `main.py` — training, evaluation and prediction.
+- `student_performance.csv` — 100 synthetic demo records.
+- `requirements.txt` — Python dependencies.
 
-🚀 Building projects and improving my programming skills.
+## Run
+1. Install Python 3.
+2. Open a terminal in this folder.
+3. Run `python -m pip install -r requirements.txt`
+4. Run `python main.py`
 
-Technical Skills
-
-- Python
-- SQL
-- Java
-- C++
-- Pandas
-- NumPy
-
-My Goals
-
-- Strengthen programming fundamentals.
-- Build real-world projects.
-- Learn Data Structures and Algorithms.
-- Explore software development and data analytics.
-
-Connect With Me
-
-- "LinkedIn" (https://www.linkedin.com/in/anushka-bhosale-598a08340/)
+## Important dataset limitation
+The included data is synthetic and its labels are generated using an illustrative scoring rule. Accuracy only measures performance on this demonstration dataset; it is not evidence of real-world predictive accuracy. Do not use it for real academic decisions.
